@@ -1,0 +1,75 @@
+.bg-image{
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+    url(0aa33c4c483f63a5a1ec383457aa0f98.jpg);
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    opacity: 75%;
+    z-index: 1;
+   
+
+}
+.text-center{
+    font-family:
+    'bebas neue', sans-serif;
+    font-size: 60px;
+}
+
+#email{
+    height: 60px;
+    width: 400px;
+    font-size: large;
+    background: linear-gradient(rgba(0,0,0,0.3),rgba(0,0,0.2));
+    
+
+}
+
+#email{
+    height: 50px;
+    width: 400px;
+    font-weight: bolder;
+    color: white;
+}
+
+#get{
+    height: 50px;
+    
+}
+.gradient-line{
+    display: block;
+    height: 5px;
+    background:linear-gradient(to right, #0000, #ff0019 50% , #0000);
+    margin-top: 50px;
+    
+}
+
+.container{
+    border-radius: 4px;
+}
+
+.bg-navy{
+    background: linear-gradient(135deg, #0f0f1f,#22075e);
+    border: 1px solid black;
+    border-radius: 5px;
+    
+}
+
+#accordian{
+    background-color: black;
+color: white;
+}
+
+#grid2nd{
+    background-color: black;
+    color: white;
+}
+
+.list-inline-item{
+    margin-left:10px ;
+}
+
+.card:hover {
+    transform: scale(1.1);                      /* increases size */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);     /* optional shadow effect */
+}
